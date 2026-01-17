@@ -1,0 +1,5 @@
+{
+  "name": "StudentDashBoard",
+  "description": "Un tableau de bord tout-en-un pour les étudiants en informatique : tâches, habitudes et coaching IA.",
+  "requestFramePermissions": []
+}
